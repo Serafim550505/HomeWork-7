@@ -101,6 +101,8 @@ public class Main {
             System.out.println("Минута " + minute + ". Заряд: " + charge + " % ");
         }
         System.out.println("Время зарядки составило " + minute + " минут");
+        System.out.println();
+        System.out.println();
 
 
 
