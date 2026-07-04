@@ -17,12 +17,14 @@ public class Main {
 
 
         System.out.println(" Задача № 2 ");
-        int dictanse = 42195;
+        int distance = 0;
         do {
-            System.out.println("Держись осталось " + dictanse + " метров ");
-            dictanse = dictanse - 500;
+            System.out.println("Держитесь! Осталось " + (42_195 - distance) + " метров");
+            distance += 500;
+        } while (distance < 42_195);
+        for (distance = 0; distance < 42_195; distance += 500) {
+            System.out.println("Держитесь! Осталось " + (42_195 - distance) + " метров");
         }
-        while (dictanse > 0);
         System.out.println();
         System.out.println();
 
@@ -30,15 +32,29 @@ public class Main {
         System.out.println(" Задача № 3 ");
         int money = 1000;
         int day = 1;
+
         while (money > 0) {
+
             if (day % 5 == 0) {
                 day++;
                 continue;
             }
+
             money -= 100;
             day++;
         }
-        System.out.println("На парковку хватит на " + (day - 1) + " дней.");
+
+        System.out.println("На парковку хватит на " + (day - 1) + " дней");
+        money = 1000;
+        day = 1;
+        for (; money > 0; day++) {
+            if (day % 5 == 0) {
+                continue;
+            }
+            money -= 100;
+        }
+        System.out.println("На парковку хватит на " + (day - 1) + " дней");
+
         System.out.println();
         System.out.println();
 
