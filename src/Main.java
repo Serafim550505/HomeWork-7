@@ -82,7 +82,7 @@ public class Main {
             if (charge > 100) {
                 charge = 100;
             }
-            System.out.println("Минута " + minute + ". Заряд: " + charge + "%");
+            System.out.println("Минута " + minute + ". Заряд: " + charge + " % ");
         }
         System.out.println("Время зарядки составило " + minute + " минут");
 
