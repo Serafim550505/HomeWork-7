@@ -22,14 +22,19 @@ public class Main {
             System.out.println("Держитесь! Осталось " + (42_195 - distance) + " метров");
             distance += 500;
         } while (distance < 42_195);
-        for (distance = 0; distance < 42_195; distance += 500) {
-            System.out.println("Держитесь! Осталось " + (42_195 - distance) + " метров");
+        System.out.println();
+        System.out.println();
+
+
+        System.out.println(" часть 2 ");
+        for (int Distance = 0; Distance <= 42_195; Distance += 500){
+            System.out.println(" Держись ! Ты пробежал(а)  " + (Distance )  + " метров ");
         }
         System.out.println();
         System.out.println();
 
 
-        System.out.println(" Задача № 3 ");
+            System.out.println(" Задача № 3 ");
         int money = 1000;
         int day = 1;
 
@@ -103,7 +108,6 @@ public class Main {
         System.out.println("Время зарядки составило " + minute + " минут");
         System.out.println();
         System.out.println();
-
 
 
     }
