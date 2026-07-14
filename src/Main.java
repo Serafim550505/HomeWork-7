@@ -69,12 +69,11 @@ public class Main {
         int total = 0;
         while (true) {
             month++;
-            total += 15_000;
+            total += 15_000 ;
             if (month % 6 == 0) {
                 total += total * 7 / 100;
             }
-            System.out.println("Месяц " + month +
-                    ", сумма накоплений равна " + total + " рублей");
+            System.out.println("Месяц " + month + ", сумма накоплений равна " + total + " рублей");
             if (total >= 12_000_000) {
                 break;
             }
@@ -83,31 +82,28 @@ public class Main {
         System.out.println();
 
 
-        System.out.println(" Задача № 5");
+        System.out.println("Задача № 5");
         int charge = 20;
         int minute = 0;
         int overheats = 0;
-        while (charge < 100 && overheats <= 3) {
+        while (charge < 100 && overheats < 3) {
             minute++;
             if (minute % 10 == 0) {
                 overheats++;
-                System.out.println("Перегрев! Зарядка приостановлена.");
+                System.out.println("Перегрев - " + overheats);
                 minute += 2;
-                if (overheats > 3) {
-                    System.out.println("Зарядка прекращена. Текущий заряд: " + charge + "%");
-                    break;
-                }
                 continue;
             }
             charge += 2;
-            if (charge > 100) {
-                charge = 100;
-            }
-            System.out.println("Минута " + minute + ". Заряд: " + charge + " % ");
+            System.out.println("Минута " + minute +
+                    ". Заряд: " + charge + "%");
         }
-        System.out.println("Время зарядки составило " + minute + " минут");
-        System.out.println();
-        System.out.println();
+        if (charge >= 100) {
+            System.out.println("Зарядка успешно завершена.");
+        } else {
+            System.out.println("Зарядка прекращена. Текущий заряд: " + charge + "%");
+        }
+        System.out.println("Время зарядки составило " + minute + " минут.");
 
 
     }
